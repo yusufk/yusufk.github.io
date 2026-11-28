@@ -4,6 +4,16 @@ import React, { Component } from 'react';
 // GitHub repos on the Repositories tab. Card style inspired by tinytooltown.com.
 const PROJECTS = [
     {
+        name: 'dapp-ai',
+        tagline: 'Democratizing AI ownership through sharded, community-hosted LLMs.',
+        description: 'A decentralized LLM hosting protocol and working full-stack prototype combining pipeline-parallel model sharding, IPFS CIDv1 weight provenance, Residual-Delta Proof-of-Inference, Ethereum L2 smart contracts, and a drop-in OpenAI-compatible API.',
+        tags: ['ai', 'ethereum', 'ipfs', 'pytorch'],
+        stack: 'Python & Solidity',
+        image: null,
+        repo: 'https://github.com/yusufk/dapp-ai',
+        demo: 'https://yusuf.kaka.co.za/dapp-ai/',
+    },
+    {
         name: 'Recipo',
         tagline: 'Recipes, version controlled.',
         description: 'A git-based recipe site for devs who cook. Everything lives in Git — markdown files, PRs for contributions, GitHub OAuth. No database, no CMS.',
