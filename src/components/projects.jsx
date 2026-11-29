@@ -9,7 +9,7 @@ const PROJECTS = [
         description: 'A decentralized LLM hosting protocol and working full-stack prototype combining pipeline-parallel model sharding, IPFS CIDv1 weight provenance, Residual-Delta Proof-of-Inference, Ethereum L2 smart contracts, and a drop-in OpenAI-compatible API.',
         tags: ['ai', 'ethereum', 'ipfs', 'pytorch'],
         stack: 'Python & Solidity',
-        image: null,
+        image: 'data/projects/dapp-ai.png',
         repo: 'https://github.com/yusufk/dapp-ai',
         demo: 'https://yusuf.kaka.co.za/dapp-ai/',
     },
