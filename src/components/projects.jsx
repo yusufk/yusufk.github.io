@@ -64,6 +64,16 @@ const PROJECTS = [
         demo: 'https://yusuf.kaka.co.za/ZoomacIt/',
     },
     {
+        name: 'PaintDrop Pro',
+        tagline: 'Paint Shop Pro, reborn for the Mac.',
+        description: 'A native macOS layered image editor inspired by the classic Jasc Paint Shop Pro workspace. Tiled Metal rendering, raster and vector layers, 12 blend modes, and a local-first AI companion that edits through the same undoable command stack as you. Distributed via Homebrew.',
+        tags: ['swift', 'macos', 'metal'],
+        stack: 'Swift',
+        image: 'data/projects/paintdroppro.png',
+        repo: 'https://github.com/yusufk/PaintDropPro',
+        demo: null,
+    },
+    {
         name: 'Kiro-Claw',
         tagline: 'Telegram ↔ AI agent bridge.',
         description: 'A containerised Python bridge that lets a Telegram bot drive an AI CLI agent, with task scheduling, proactive messaging, and an event bus for smart-home integration.',
